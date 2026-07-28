@@ -1,0 +1,20 @@
+Output: public/images/camera-inspection.webp
+Aspect ratio: 16:9
+
+A frame from a real sewer pipe inspection camera looking down the inside of an
+old cast iron building drain line. Circular pipe interior receding into
+darkness, lit by the camera head's hard ring light, rough scaled and corroded
+pipe walls with mineral buildup, a shallow band of dark water along the bottom
+of the pipe. Slight barrel distortion and vignette from the small lens, faint
+sensor grain, cool blue-gray cast. Documentary and technical, no text, no
+overlays, no timestamps, no graphics, no people. Looks like authentic CCTV
+drain survey footage.
+
+Why these constraints:
+- "No timestamps or overlays" — real inspection software burns in a timecode,
+  but a generated one would be nonsense text. The overlay in the UI is drawn
+  in HTML instead so it reads correctly.
+- "Barrel distortion, vignette, sensor grain" — these artifacts are what make
+  the frame legible as genuine push-camera footage rather than a render.
+- "Cast iron, scale, mineral buildup" — accurate to older NYC building
+  laterals, which is the audience's actual housing stock.

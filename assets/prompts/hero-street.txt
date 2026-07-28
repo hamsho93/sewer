@@ -1,0 +1,21 @@
+Output: public/images/hero-street.webp
+Aspect ratio: 16:9
+
+Editorial documentary photograph, no text or logos anywhere: an unmarked clean
+white commercial service van parked at the curb on a quiet Brooklyn brownstone
+street in front of a pre-war residential apartment building. Overcast
+early-morning light, cool desaturated color grading, muted grays and deep
+blue-greens, wet asphalt. Shot on a 35mm lens at eye level, natural
+perspective, sharp architectural detail, no people, no lens flare, no HDR, no
+oversaturation. Understated professional infrastructure mood, not advertising
+stock photography. Left third of the frame darker and visually calm to allow
+text overlay.
+
+Why these constraints:
+- "No text or logos" — generated signage renders as garbled pseudo-text, and
+  any van branding would conflict with the client's real livery.
+- "No people" — the design doc rules out homeowner/crew stock cheesiness, and
+  people in frame date an image fast.
+- "Left third darker" — the headline and CTA sit over the left of the hero.
+- "Overcast, desaturated" — matches the deep navy palette and reads as
+  professional rather than promotional.

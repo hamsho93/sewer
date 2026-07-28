@@ -1,0 +1,23 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        # Pinned rather than left to the build image default: Amplify Hosting
+        # dropped Node 18 and older, and this is the version the app is
+        # developed and verified against. Amplify supports 20, 22, and 24.
+        - nvm use 20
+        - npm ci --cache .npm --prefer-offline
+    build:
+      commands:
+        - npm run build
+  artifacts:
+    # .next is the baseDirectory for Next.js apps on Amplify Hosting compute
+    # (WEB_COMPUTE), which is what serves the /api/contact route.
+    baseDirectory: .next
+    files:
+      - "**/*"
+  cache:
+    paths:
+      - .next/cache/**/*
+      - .npm/**/*
